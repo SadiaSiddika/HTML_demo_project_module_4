@@ -1,0 +1,26 @@
+.hero-container{
+  display: flex;
+  align-items: center;
+  background-color: lightseagreen;
+  border-radius: 25px;
+
+}
+.hero-container img{
+  height: 200px;
+  width: 150px;
+  border: 25px;
+  padding: 10px 20px;
+}
+body{
+  max-width: 1240;
+  background-color: blueviolet;
+  margin: 0 auto;
+}
+.para-container{
+  width: 50%;
+}
+.hero-container input{
+  background-color: chartreuse;
+  font-size: medium;
+  cursor: pointer;
+}

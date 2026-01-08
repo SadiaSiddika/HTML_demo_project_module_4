@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlexBox</title>
+  <style>
+    .Contain {
+      display: flex;
+    }
+
+    .Contain div {
+      border: 2px solid blueviolet;
+      height: 50px;
+      width: 200px;
+      font-size: 3em;
+    }
+
+    .Box {
+      height: 150px;
+      width: 200px;
+      font-size: 4em;
+      border: 2px solid tomato;
+    }
+
+    .BoxContainer {
+      display: flex;
+      gap: 50px;
+    }
+
+    .use {
+      border: 2px solid blueviolet;
+      height: 50px;
+      width: 200px;
+      font-size: 2em;
+      background-color: brown;
+
+    }
+
+    .userContainer {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .cardcontainer {
+      display: flex;
+    }
+  </style>
+  <link rel="stylesheet" href="styles/nav.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="blogs.html">Blogging</a></li>
+        <li><a href="center.html">Center</a></li>
+        <li><a href="form.html">Form</a></li>
+        <li><a href="table.html">Table</a></li>
+        <li><a href="flexBox.html">Box</a></li>
+        <li><a href="auto.html">Margin Auto</a></li>
+
+      </ul>
+    </nav>
+
+  </header>
+  <div class="Contain">
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <div>4</div>
+    <div>5</div>
+    <div>6</div>
+    <div>7</div>
+  </div>
+  <div class="BoxContainer">
+    <div class="Box">1</div>
+    <div class="Box">2</div>
+    <div class="Box">3</div>
+    <div class="Box">4</div>
+    <div class="Box">5</div>
+    <div class="Box">6</div>
+    <div class="Box">7</div>
+  </div>
+  <div class="userContainer">
+    <div class="use">user 1</div>
+    <div class="use">user 2</div>
+    <div class="use">user 3</div>
+
+
+  </div>
+  <div class="cardcontainer">
+    <div class="use">1</div>
+    <div class="use">2</div>
+    <div class="use">3</div>
+    <div class="use">4</div>
+    <div class="use">5</div>
+    <div class="use">6</div>
+    <div class="use">7</div>
+  </div>
+
+
+</body>
+
+</html>
